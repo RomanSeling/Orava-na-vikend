@@ -1,0 +1,132 @@
+[
+  {
+    "id": "hero",
+    "file": "images/hero.webp",
+    "title": "File:Výhlad zo Sivého vrchu.jpg",
+    "author": "Lupask",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:V%C3%BDhlad_zo_Siv%C3%A9ho_vrchu.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "hrad",
+    "file": "images/hrad.webp",
+    "title": "File:JBZamekOrawski v2.jpg",
+    "author": "The original uploader was Jurbox at Polish Wikipedia.",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:JBZamekOrawski_v2.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "priehrada",
+    "file": "images/priehrada.webp",
+    "title": "File:Vtáčí ostrov, Oravská priehrada, Námestovo - Slanica, okres Námestovo, Žilinský kraj, Slovensko 02.jpg",
+    "author": "Fry72",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vt%C3%A1%C4%8D%C3%AD_ostrov,_Oravsk%C3%A1_priehrada,_N%C3%A1mestovo_-_Slanica,_okres_N%C3%A1mestovo,_%C5%BDilinsk%C3%BD_kraj,_Slovensko_02.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "slanica",
+    "file": "images/slanica.webp",
+    "title": "File:Slanický ostrov umenia, Oravská priehrada.jpg",
+    "author": "Oravská galéria v Dolnom Kubíne",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Slanick%C3%BD_ostrov_umenia,_Oravsk%C3%A1_priehrada.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "brestova",
+    "file": "images/brestova.webp",
+    "title": "File:National natural monument Brestovska jaskyna (15).jpg",
+    "author": "Huhulenik",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:National_natural_monument_Brestovska_jaskyna_(15).jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "hviezdoslav",
+    "file": "images/hviezdoslav.webp",
+    "title": "File:Horáreň v Oravskej Polhore.jpg",
+    "author": "Vegetator",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Hor%C3%A1re%C5%88_v_Oravskej_Polhore.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "leštiny",
+    "file": "images/leštiny.webp",
+    "title": "File:Artikulárny kostol Leštiny.JPG",
+    "author": "hrusmar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Artikul%C3%A1rny_kostol_Le%C5%A1tiny.JPG",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "rohacka",
+    "file": "images/rohacka.webp",
+    "title": "File:Dolina Rohacka a4.jpg",
+    "author": "Jerzy Opioła",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Dolina_Rohacka_a4.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "flor",
+    "file": "images/flor.webp",
+    "title": "File:Florinov dom, Dolný Kubín, Slovensko.jpg",
+    "author": "Oto Zapletal",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Florinov_dom,_Doln%C3%BD_Kub%C3%ADn,_Slovensko.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "kubinska",
+    "file": "images/kubinska.webp",
+    "title": "File:Kubínska hoľa 7MF4.jpg",
+    "author": "Jerzy Opioła",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Kub%C3%ADnska_ho%C4%BEa_7MF4.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "rio",
+    "file": "images/rio.webp",
+    "title": "File:Statue of Jesus in Klin.jpg",
+    "author": "Photograph:  Schliemann",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Statue_of_Jesus_in_Klin.jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "plesa",
+    "file": "images/plesa.webp",
+    "title": "File:Naučný chodník Roháčské plesá - panoramio (11).jpg",
+    "author": "Michal Jakubský",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nau%C4%8Dn%C3%BD_chodn%C3%ADk_Roh%C3%A1%C4%8Dsk%C3%A9_ples%C3%A1_-_panoramio_(11).jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  },
+  {
+    "id": "skanzen",
+    "file": "images/skanzen.webp",
+    "title": "File:Múzeum oravskej dediny Zuberec - Brestová (8).jpg",
+    "author": "Dezidor",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:M%C3%BAzeum_oravskej_dediny_Zuberec_-_Brestov%C3%A1_(8).jpg",
+    "changes": "Zmenšenie a konverzia do WebP; pri zobrazení môže byť fotografia orezaná pomocou CSS."
+  }
+]
