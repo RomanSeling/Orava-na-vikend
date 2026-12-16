@@ -22,7 +22,7 @@ const related = computed(() =>
 const credit = computed(() => credits.find((item) => item.id === place.value?.image))
 const mapUrl = computed(
   () =>
-    `https://www.openstreetmap.org/search?query=${encodeURIComponent(`${place.value?.name}, ${place.value?.location}, Slovensko`)}`,
+    `https://www.openstreetmap.org/search?query=${encodeURIComponent(`${place.value?.name}, Slovensko`)}`,
 )
 watch(
   place,
